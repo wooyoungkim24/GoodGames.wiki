@@ -5,22 +5,19 @@
 * Logged in users are directed to their profile page which displays their stuff
 * Logged out users directed to splash page
 
-# 2. A production README file for your GitHub repository containing
-# 3. Hosting on Heroku
+# 2. Game "collections"
+* User can mark which games they have already played
+* User can mark which games they want to play in the future
+* User can mark which games they are currently playing
+* User can create custom collections from other criteria (bonus)
 
-# 4. Game "collections"
-* played games
-* want to play
-* currently playing
-* custom grouping of games (bonus)
+# 3. Database of games
+* User has the ability to view the full database of games
+* User has the ability to search the database of games(bonus)
+* Each game shows an average rating of the game 
+* Each game has additional game tags (bonus)
+* User can see if a game belongs to a collection they have
 
-# 5. Database of games
-* ability to view database of games
-* ability to search database of games(bonus)
-* shows average rating of game 
-* shows game tags (bonus)
-* can see if game belongs to a collection you have
-
-# 6. Reviews/Ratings
-* view/write reviews
-* Leave star ratings of games
+# 4. Reviews/Ratings
+* User is able to view/write reviews
+* User is able to leave star ratings of games

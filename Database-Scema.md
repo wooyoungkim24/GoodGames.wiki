@@ -1,10 +1,9 @@
 https://dbdiagram.io/
-
+```
 Table Users {
   id integer [primary key]
   email email [not null, unique]
   hashedPassword string [not null]
-  
 }
 
 Table Reviews {
@@ -47,3 +46,4 @@ Ref: "GroupOfCollections"."userId" - "Users"."id"
 Ref: "Collections"."id" < "GroupOfCollections"."collectionsId"
 
 Ref: "Games"."id" < "Collections"."gameId"
+```
